@@ -173,7 +173,7 @@ export default function ProjectsPage() {
                 )}
 
                 {/* Speech (Anjali Raam) */}
-                {'speech' in speaker && (
+                {'speech' in speaker && speaker.speech && (
                   <div className="space-y-3 text-sm text-gray-400 leading-relaxed">
                     {speaker.speech.map((para, i) => <p key={i}>{para}</p>)}
                   </div>
