@@ -32,6 +32,7 @@ export default function PhotoGallery({ photos, alt }: { photos: string[]; alt: s
             <img
               src={photo}
               alt={alt}
+              loading={i < 8 ? 'eager' : 'lazy'}
               draggable={false}
               onContextMenu={e => e.preventDefault()}
               className="w-full h-full object-cover group-hover:scale-105 transition duration-500 select-none pointer-events-auto"
