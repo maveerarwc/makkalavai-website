@@ -157,7 +157,7 @@ export default function ProjectsPage() {
                 </video>
 
                 {/* Bio (Robert Evans) */}
-                {'highlights' in speaker && (
+                {'highlights' in speaker && speaker.bio && (
                   <div className="space-y-3 text-sm text-gray-400">
                     {speaker.bio.map((line, i) => <p key={i}>{line}</p>)}
                     <ul className="space-y-2 mt-2">
