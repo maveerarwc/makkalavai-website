@@ -42,7 +42,7 @@ export default function PeaceTalksPage() {
             <div className="w-1 h-8 bg-red-700" />
             <h1 className="text-3xl font-bold text-white uppercase tracking-wider">Peace Talks</h1>
           </div>
-          <p className="text-yellow-400 text-lg font-semibold mb-4">Peace Talks: Tamileelam – Sri Lanka</p>
+          <p className="text-lavender-300 text-lg font-semibold mb-4">Peace Talks: Tamileelam – Sri Lanka</p>
           <p className="text-gray-400 max-w-3xl leading-relaxed">
             Throughout decades of conflict, multiple rounds of peace negotiations took place between the Tamil Eelam leadership and the Sri Lankan government. Each attempt represented a genuine effort to find a peaceful political solution to the Tamil question — yet every round of talks ultimately collapsed, primarily due to the Sri Lankan government's failure to honour agreements and its continued military aggression against the Tamil people.
           </p>

@@ -20,7 +20,7 @@ export default function Home() {
             <Link href="/about" className="bg-red-700 hover:bg-red-600 text-white px-8 py-3 font-semibold text-sm uppercase tracking-wide transition">
               Learn More
             </Link>
-            <Link href="/donate" className="border border-yellow-500 hover:bg-yellow-500 hover:text-black text-yellow-400 px-8 py-3 font-semibold text-sm uppercase tracking-wide transition">
+            <Link href="/donate" className="border border-yellow-500 hover:bg-yellow-500 hover:text-black text-lavender-300 px-8 py-3 font-semibold text-sm uppercase tracking-wide transition">
               Support Us
             </Link>
           </div>
