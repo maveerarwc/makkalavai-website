@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { PROJECTS } from '@/lib/projects'
 
 export default function Home() {
   return (
@@ -94,24 +95,15 @@ export default function Home() {
             <h2 className="text-2xl font-bold text-gray-900 uppercase tracking-wider">Latest News</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <Link href="/projects" className="group border border-gray-200 hover:border-[#4B0082] hover:shadow-md transition p-6 block">
-              <p className="text-[#4B0082] text-xs uppercase tracking-wider mb-2">Press Release</p>
-              <h3 className="text-gray-900 font-bold mb-3 group-hover:text-[#4B0082] transition">Urimaikkaha Ezhu Tamila 2025</h3>
-              <p className="text-gray-500 text-sm">The protest took place in Brussels, Belgium on 23.06.2025 to condemn the systematic genocide against Tamils...</p>
-              <p className="text-[#4B0082] text-xs mt-4 font-semibold">Read more →</p>
-            </Link>
-            <Link href="/projects" className="group border border-gray-200 hover:border-[#4B0082] hover:shadow-md transition p-6 block">
-              <p className="text-[#4B0082] text-xs uppercase tracking-wider mb-2">Conference 2026</p>
-              <h3 className="text-gray-900 font-bold mb-3 group-hover:text-[#4B0082] transition">ICET Conference Updates</h3>
-              <p className="text-gray-500 text-sm">Stay updated with the latest developments from our international conference planning and activities...</p>
-              <p className="text-[#4B0082] text-xs mt-4 font-semibold">Read more →</p>
-            </Link>
-            <Link href="/media" className="group border border-gray-200 hover:border-[#4B0082] hover:shadow-md transition p-6 block">
-              <p className="text-[#4B0082] text-xs uppercase tracking-wider mb-2">Media</p>
-              <h3 className="text-gray-900 font-bold mb-3 group-hover:text-[#4B0082] transition">Photo Gallery</h3>
-              <p className="text-gray-500 text-sm">View our media gallery showcasing global Tamil diaspora events, demonstrations, and community activities...</p>
-              <p className="text-[#4B0082] text-xs mt-4 font-semibold">View gallery →</p>
-            </Link>
+            {PROJECTS.map(project => (
+              <Link key={project.slug} href={`/projects/${project.slug}`} className="group border border-gray-200 hover:border-[#4B0082] hover:shadow-md transition p-6 block">
+                <p className="text-[#4B0082] text-xs uppercase tracking-wider mb-2">{project.category}</p>
+                <h3 className="text-gray-900 font-bold mb-3 group-hover:text-[#4B0082] transition">{project.title}</h3>
+                <p className="text-gray-500 text-sm">{project.location} — {project.date}</p>
+                <p className="text-gray-500 text-sm mt-2 line-clamp-2">{project.summary}</p>
+                <p className="text-[#4B0082] text-xs mt-4 font-semibold">Read more →</p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
