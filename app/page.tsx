@@ -31,7 +31,15 @@ export default function Home() {
       <section className="bg-gray-50 py-20 px-4">
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white border border-gray-200 p-8 hover:border-[#4B0082] hover:shadow-md transition group">
-            <div className="text-4xl mb-4">🌍</div>
+            <div className="mb-5">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="17" stroke="#4B0082" strokeWidth="2"/>
+                <ellipse cx="20" cy="20" rx="8" ry="17" stroke="#4B0082" strokeWidth="2"/>
+                <line x1="3" y1="20" x2="37" y2="20" stroke="#4B0082" strokeWidth="2"/>
+                <line x1="5" y1="12" x2="35" y2="12" stroke="#4B0082" strokeWidth="1.5"/>
+                <line x1="5" y1="28" x2="35" y2="28" stroke="#4B0082" strokeWidth="1.5"/>
+              </svg>
+            </div>
             <p className="text-gray-600 text-sm leading-relaxed mb-6">
               Representing the voice of Tamils at global platforms and promoting a political solution based on the Vaddukoddai Resolution (1976).
             </p>
@@ -40,7 +48,17 @@ export default function Home() {
             </div>
           </div>
           <div className="bg-white border border-gray-200 p-8 hover:border-[#4B0082] hover:shadow-md transition group">
-            <div className="text-4xl mb-4">🤝</div>
+            <div className="mb-5">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="13" cy="12" r="5" stroke="#4B0082" strokeWidth="2"/>
+                <circle cx="27" cy="12" r="5" stroke="#4B0082" strokeWidth="2"/>
+                <path d="M4 34c0-6 4-10 9-10" stroke="#4B0082" strokeWidth="2" strokeLinecap="round"/>
+                <path d="M36 34c0-6-4-10-9-10" stroke="#4B0082" strokeWidth="2" strokeLinecap="round"/>
+                <path d="M15 24c1.5-1 3.5-1.5 5-1.5s3.5.5 5 1.5" stroke="#4B0082" strokeWidth="2" strokeLinecap="round"/>
+                <path d="M15 24c0 4 2 8 5 10" stroke="#4B0082" strokeWidth="2" strokeLinecap="round"/>
+                <path d="M25 24c0 4-2 8-5 10" stroke="#4B0082" strokeWidth="2" strokeLinecap="round"/>
+              </svg>
+            </div>
             <p className="text-gray-600 text-sm leading-relaxed mb-6">
               Connecting and strengthening Tamil organizations worldwide through cooperation, communication and shared strategies.
             </p>
@@ -49,7 +67,15 @@ export default function Home() {
             </div>
           </div>
           <div className="bg-white border border-gray-200 p-8 hover:border-[#4B0082] hover:shadow-md transition group">
-            <div className="text-4xl mb-4">⚙️</div>
+            <div className="mb-5">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="26" width="8" height="10" stroke="#4B0082" strokeWidth="2"/>
+                <rect x="16" y="18" width="8" height="18" stroke="#4B0082" strokeWidth="2"/>
+                <rect x="28" y="10" width="8" height="26" stroke="#4B0082" strokeWidth="2"/>
+                <polyline points="6,24 20,14 32,8" stroke="#4B0082" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                <polyline points="27,8 32,8 32,13" stroke="#4B0082" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </div>
             <p className="text-gray-600 text-sm leading-relaxed mb-6">
               Supporting projects that uplift, empower and advance Tamil communities everywhere.
             </p>
