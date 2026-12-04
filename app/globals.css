@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-  --color-royal-950: #0f0202;
-  --color-royal-900: #1c0404;
-  --color-royal-800: #2e0808;
-  --color-royal-700: #450c0c;
-  --color-royal-600: #5e1010;
+  --color-royal-950: #1e0404;
+  --color-royal-900: #2d0606;
+  --color-royal-800: #420909;
+  --color-royal-700: #5c0d0d;
+  --color-royal-600: #7a1111;
   --color-gold-700: #9a6f0a;
   --color-gold-600: #b8860b;
   --color-gold-500: #d4a017;
@@ -18,6 +18,6 @@
 }
 
 body {
-  background: #0f0202;
+  background: #1e0404;
   color: #fff;
 }
