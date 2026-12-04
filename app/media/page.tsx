@@ -37,14 +37,14 @@ export default function MediaPage() {
   const projects = getMediaProjects()
 
   return (
-    <div className="bg-[#12002e] min-h-screen">
-      <div className="bg-[#1e0050] border-b border-[#3d0082] py-10 md:py-16 px-4">
+    <div className="bg-white min-h-screen">
+      <div className="bg-gray-50 border-b border-gray-200 py-10 md:py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-4">
-            <div className="w-1 h-8 bg-red-700" />
-            <h1 className="text-3xl font-bold text-white uppercase tracking-wider">Media</h1>
+            <div className="w-1 h-8 bg-[#4B0082]" />
+            <h1 className="text-3xl font-bold text-gray-900 uppercase tracking-wider">Media</h1>
           </div>
-          <p className="text-gray-400 max-w-2xl">
+          <p className="text-gray-500 max-w-2xl">
             Our media page offers a visual overview of ICET's global activities, events, and collaborations. These photos reflect the unity, engagement, and ongoing efforts of the international Tamil diaspora.
           </p>
         </div>
@@ -57,7 +57,7 @@ export default function MediaPage() {
 
         {projects.map(project => (
           <div key={project.folderName}>
-            <h2 className="text-2xl font-bold text-white mb-1 border-l-4 border-red-700 pl-4">
+            <h2 className="text-2xl font-bold text-gray-900 mb-1 border-l-4 border-[#4B0082] pl-4">
               {project.title}
             </h2>
             {PROJECT_BLURBS[project.title] && (

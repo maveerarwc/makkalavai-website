@@ -35,28 +35,28 @@ export default function PeaceTalksPage() {
   ]
 
   return (
-    <div className="bg-[#12002e] min-h-screen">
-      <div className="bg-[#1e0050] border-b border-[#3d0082] py-10 md:py-16 px-4">
+    <div className="bg-white min-h-screen">
+      <div className="bg-gray-50 border-b border-gray-200 py-10 md:py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-4">
-            <div className="w-1 h-8 bg-red-700" />
-            <h1 className="text-3xl font-bold text-white uppercase tracking-wider">Peace Talks</h1>
+            <div className="w-1 h-8 bg-[#4B0082]" />
+            <h1 className="text-3xl font-bold text-gray-900 uppercase tracking-wider">Peace Talks</h1>
           </div>
-          <p className="text-[#D1C4E9] text-lg font-semibold mb-4">Peace Talks: Tamileelam – Sri Lanka</p>
-          <p className="text-gray-400 max-w-3xl leading-relaxed">
+          <p className="text-[#4B0082] text-lg font-semibold mb-4">Peace Talks: Tamileelam – Sri Lanka</p>
+          <p className="text-gray-500 max-w-3xl leading-relaxed">
             Throughout decades of conflict, multiple rounds of peace negotiations took place between the Tamil Eelam leadership and the Sri Lankan government. Each attempt represented a genuine effort to find a peaceful political solution to the Tamil question — yet every round of talks ultimately collapsed, primarily due to the Sri Lankan government's failure to honour agreements and its continued military aggression against the Tamil people.
           </p>
-          <p className="text-gray-400 max-w-3xl leading-relaxed mt-4">
+          <p className="text-gray-500 max-w-3xl leading-relaxed mt-4">
             These peace talks stand as historical evidence that the Tamil leadership consistently pursued a negotiated solution, while the Sri Lankan state repeatedly chose war over peace.
           </p>
         </div>
       </div>
 
       {/* Tab navigation */}
-      <div className="border-b border-[#3d0082]">
+      <div className="border-b border-gray-200">
         <div className="max-w-6xl mx-auto px-4 flex overflow-x-auto">
           {talks.map(talk => (
-            <a key={talk.id} href={`#${talk.id}`} className="px-6 py-3 text-sm font-semibold text-gray-400 hover:text-white hover:bg-[#2d0070] transition whitespace-nowrap border-b-2 border-transparent hover:border-red-700">
+            <a key={talk.id} href={`#${talk.id}`} className="px-6 py-3 text-sm font-semibold text-gray-500 hover:text-gray-900 hover:bg-gray-100 transition whitespace-nowrap border-b-2 border-transparent hover:border-[#4B0082]">
               {talk.location}
             </a>
           ))}
@@ -64,33 +64,33 @@ export default function PeaceTalksPage() {
       </div>
 
       <div className="max-w-4xl mx-auto px-4 py-16">
-        <h2 className="text-2xl font-bold text-white mb-2 text-center">Overview of Peace Talks</h2>
-        <div className="w-8 h-0.5 bg-red-700 mx-auto mb-12" />
+        <h2 className="text-2xl font-bold text-gray-900 mb-2 text-center">Overview of Peace Talks</h2>
+        <div className="w-8 h-0.5 bg-[#4B0082] mx-auto mb-12" />
 
         <div className="space-y-16">
           {talks.map(talk => (
             <div key={talk.id} id={talk.id} className="scroll-mt-20">
-              <div className="border-l-2 border-red-700 pl-8 mb-6">
-                <h3 className="text-xl font-bold text-white mb-4">{talk.title}</h3>
-                <p className="text-gray-400 leading-relaxed">{talk.content}</p>
+              <div className="border-l-2 border-[#4B0082] pl-8 mb-6">
+                <h3 className="text-xl font-bold text-gray-900 mb-4">{talk.title}</h3>
+                <p className="text-gray-500 leading-relaxed">{talk.content}</p>
               </div>
 
               {/* PDF viewer */}
-              <div className="bg-[#1e0050] border border-[#3d0082] p-4">
+              <div className="bg-gray-50 border border-gray-200 p-4">
                 <div className="flex items-center justify-between mb-3">
-                  <p className="text-gray-400 text-sm">📄 Official Document — {talk.location}</p>
+                  <p className="text-gray-500 text-sm">📄 Official Document — {talk.location}</p>
                   <a
                     href={talk.pdf}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-red-400 hover:text-red-300 text-xs font-semibold border border-red-700 px-3 py-1 transition"
+                    className="text-[#4B0082] hover:text-red-300 text-xs font-semibold border border-[#4B0082] px-3 py-1 transition"
                   >
                     Open PDF ↗
                   </a>
                 </div>
                 <iframe
                   src={talk.pdf}
-                  className="hidden md:block w-full h-96 border border-[#3d0082]"
+                  className="hidden md:block w-full h-96 border border-gray-200"
                   title={talk.title}
                 />
                 <p className="md:hidden text-gray-500 text-xs mt-2">Open the PDF via the button above to view the document.</p>

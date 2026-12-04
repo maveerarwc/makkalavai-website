@@ -12,14 +12,14 @@ export default function AboutPage() {
   ]
 
   return (
-    <div className="bg-[#12002e] min-h-screen">
-      <div className="bg-[#1e0050] border-b border-[#3d0082] py-10 md:py-16 px-4">
+    <div className="bg-white min-h-screen">
+      <div className="bg-gray-50 border-b border-gray-200 py-10 md:py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-4">
-            <div className="w-1 h-8 bg-red-700" />
-            <h1 className="text-3xl font-bold text-white uppercase tracking-wider">About ICET</h1>
+            <div className="w-1 h-8 bg-[#4B0082]" />
+            <h1 className="text-3xl font-bold text-gray-900 uppercase tracking-wider">About ICET</h1>
           </div>
-          <p className="text-gray-400 max-w-3xl leading-relaxed">
+          <p className="text-gray-500 max-w-3xl leading-relaxed">
             This page provides a clear overview of ICET and our role as a global Tamil diaspora organization. Here you can learn about our mission, vision, and the values that guide our work, as well as the history and purpose of our council. It serves as an introduction to who we are, what we represent, and how we work to support and unite Tamil communities worldwide.
           </p>
         </div>
@@ -28,38 +28,38 @@ export default function AboutPage() {
       <div className="max-w-4xl mx-auto px-4 py-8 md:py-16 space-y-8 md:space-y-12">
 
         <div>
-          <h2 className="text-2xl font-bold text-white mb-4 border-l-4 border-red-700 pl-4">Mission</h2>
-          <p className="text-gray-300 leading-relaxed text-lg">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4 border-l-4 border-[#4B0082] pl-4">Mission</h2>
+          <p className="text-gray-700 leading-relaxed text-lg">
             Our mission is to unite the global Tamil diaspora and represent their shared political, social and cultural aspirations. ICET is committed to advancing self-determination for the Tamil Nation, protecting Tamil rights, and strengthening our communities worldwide through democratic cooperation.
           </p>
         </div>
 
         <div>
-          <h2 className="text-2xl font-bold text-white mb-4 border-l-4 border-red-700 pl-4">Vision</h2>
-          <p className="text-gray-300 leading-relaxed text-lg">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4 border-l-4 border-[#4B0082] pl-4">Vision</h2>
+          <p className="text-gray-700 leading-relaxed text-lg">
             A globally connected and empowered Tamil diaspora that stands united for justice, equality, self-determination, and the long-term security and prosperity of future generations.
           </p>
         </div>
 
         <div>
-          <h2 className="text-2xl font-bold text-white mb-4 border-l-4 border-red-700 pl-4">Preamble</h2>
-          <p className="text-gray-400 leading-relaxed mb-8">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4 border-l-4 border-[#4B0082] pl-4">Preamble</h2>
+          <p className="text-gray-500 leading-relaxed mb-8">
             We, Tamil Country Councils, Federation and Forums from many countries, recognizing the need to speak with one voice in asserting our legitimate rights, needs and concerns, wish to express our support for one International Council of Eelam Tamils to coordinate and represent the Diaspora Tamils internationally whose basic aims will be as follows:
           </p>
           <div className="space-y-4">
             {aims.map((aim, i) => (
-              <div key={i} className="flex items-start gap-4 border-l-2 border-[#3d0082] hover:border-red-700 transition pl-6 py-2">
-                <span className="text-red-600 font-bold text-sm mt-0.5 shrink-0">{String(i + 1).padStart(2, '0')}</span>
-                <p className="text-gray-400 leading-relaxed text-sm">{aim}</p>
+              <div key={i} className="flex items-start gap-4 border-l-2 border-gray-200 hover:border-[#4B0082] transition pl-6 py-2">
+                <span className="text-[#4B0082] font-bold text-sm mt-0.5 shrink-0">{String(i + 1).padStart(2, '0')}</span>
+                <p className="text-gray-500 leading-relaxed text-sm">{aim}</p>
               </div>
             ))}
           </div>
         </div>
 
-        <div className="bg-[#1e0050] border border-[#3d0082] p-6">
-          <p className="text-[#D1C4E9] font-semibold mb-2">Registration</p>
-          <p className="text-gray-400 text-sm">Registration Number: 1018.804.460</p>
-          <p className="text-gray-400 text-sm mt-1">Email: icetoffice1@gmail.com</p>
+        <div className="bg-gray-50 border border-gray-200 p-6">
+          <p className="text-[#4B0082] font-semibold mb-2">Registration</p>
+          <p className="text-gray-500 text-sm">Registration Number: 1018.804.460</p>
+          <p className="text-gray-500 text-sm mt-1">Email: icetoffice1@gmail.com</p>
         </div>
 
       </div>
