@@ -10,6 +10,13 @@ export type Speaker = {
   speech?: string[]
 }
 
+export type Country = {
+  code: string
+  name: string
+  flag: string
+  speakers?: Speaker[]
+}
+
 export type Project = {
   slug: string
   title: string
@@ -18,8 +25,8 @@ export type Project = {
   location: string
   coverImage: string
   summary: string
-  // Maveerar Naal type
-  speakers?: Speaker[]
+  // Multi-country event (e.g. Maveerar Naal)
+  countries?: Country[]
   // Press release type
   images?: string[]
   paragraphs?: string[]
@@ -34,7 +41,12 @@ export const PROJECTS: Project[] = [
     location: 'United Kingdom',
     coverImage: '/Projects/Maveerar Naal/UK/robert-evans.webp',
     summary: 'Commemorating Maveerar Naal 2026 in the United Kingdom with speeches from international supporters and community leaders.',
-    speakers: [
+    countries: [
+      {
+        code: 'uk',
+        name: 'United Kingdom',
+        flag: '🇬🇧',
+        speakers: [
       {
         id: 'robert-evans',
         name: 'Hon Robert Evans OBE',
@@ -85,6 +97,17 @@ export const PROJECTS: Project[] = [
           'எமது நாட்டின் மேம்பாடு என்பது எங்கள் அனைவரின் கடின உழைப்பில் தான் தங்கியிருக்கிறது. ஆகவே அரசியல் மற்றும் பொருளாதர ரீதியாக நாம் இணைந்து செயல்படும் போது ஒட்டு மொத்த ஈழ சமுதாயமுமே தன்னை வேகமாக வளர்த்துக்கொள்ளும் என்பதிலும், என்றோ ஒருநாள் ஈழ தேசம் எம் கைகளில் தவழும் என்பதிலும் ஐயமில்லை.',
         ],
       },
+        ],
+      },
+      { code: 'nl', name: 'Netherlands', flag: '🇳🇱' },
+      { code: 'be', name: 'Belgium', flag: '🇧🇪' },
+      { code: 'de', name: 'Germany', flag: '🇩🇪' },
+      { code: 'ch', name: 'Switzerland', flag: '🇨🇭' },
+      { code: 'fr', name: 'France', flag: '🇫🇷' },
+      { code: 'dk', name: 'Denmark', flag: '🇩🇰' },
+      { code: 'it', name: 'Italy', flag: '🇮🇹' },
+      { code: 'fi', name: 'Finland', flag: '🇫🇮' },
+      { code: 'no', name: 'Norway', flag: '🇳🇴' },
     ],
   },
   {

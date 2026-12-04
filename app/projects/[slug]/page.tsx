@@ -27,47 +27,77 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
 
       <div className="max-w-5xl mx-auto px-4 py-10 space-y-16">
 
-        {/* Maveerar Naal: speakers */}
-        {project.speakers && project.speakers.map(speaker => (
-          <div key={speaker.id} className="border border-zinc-800 p-6 md:p-8 space-y-6">
-            <div className="flex items-center gap-4">
-              {speaker.photo && (
-                <img src={speaker.photo} alt={speaker.name} className="w-16 h-16 rounded-full object-cover shrink-0 border-2 border-zinc-700" />
-              )}
-              <div>
-                <p className="text-white font-bold text-lg">{speaker.name}</p>
-                <p className="text-red-400 text-sm">{speaker.role}</p>
-              </div>
+        {/* Multi-country event (Maveerar Naal) */}
+        {project.countries && (
+          <div className="space-y-10">
+            {/* Country tabs overview */}
+            <div className="flex flex-wrap gap-2">
+              {project.countries.map(country => (
+                <a key={country.code} href={`#${country.code}`}
+                  className={`px-4 py-2 text-sm font-semibold border transition ${country.speakers?.length ? 'border-red-700 text-white hover:bg-red-700' : 'border-zinc-700 text-gray-500 cursor-default'}`}>
+                  {country.flag} {country.name}
+                </a>
+              ))}
             </div>
 
-            <video controls className="w-full border border-zinc-700" style={{ maxHeight: '480px' }}>
-              <source src={speaker.video} type="video/mp4" />
-            </video>
+            {project.countries.map(country => (
+              <div key={country.code} id={country.code}>
+                <h2 className="text-2xl font-bold text-white border-l-4 border-red-700 pl-4 mb-6">
+                  {country.flag} {country.name}
+                </h2>
 
-            {speaker.bio && speaker.highlights && (
-              <div className="space-y-3 text-sm text-gray-400">
-                {speaker.bio.map((line, i) => <p key={i}>{line}</p>)}
-                <ul className="space-y-2 mt-2">
-                  {speaker.highlights.map((h, i) => (
-                    <li key={i} className="flex gap-2">
-                      <span className="text-white font-semibold shrink-0">{h.label}:</span>
-                      <span>{h.text}</span>
-                    </li>
-                  ))}
-                </ul>
-                {speaker.recognition && <p className="italic text-gray-500 mt-3">{speaker.recognition}</p>}
-              </div>
-            )}
+                {country.speakers && country.speakers.length > 0 ? (
+                  <div className="space-y-10">
+                    {country.speakers.map(speaker => (
+                      <div key={speaker.id} className="border border-zinc-800 p-6 md:p-8 space-y-6">
+                        <div className="flex items-center gap-4">
+                          {speaker.photo && (
+                            <img src={speaker.photo} alt={speaker.name} className="w-16 h-16 rounded-full object-cover shrink-0 border-2 border-zinc-700" />
+                          )}
+                          <div>
+                            <p className="text-white font-bold text-lg">{speaker.name}</p>
+                            <p className="text-red-400 text-sm">{speaker.role}</p>
+                          </div>
+                        </div>
 
-            {speaker.speech && (
-              <div className="space-y-3 text-sm text-gray-400 leading-relaxed">
-                {speaker.speech.map((para, i) => <p key={i}>{para}</p>)}
+                        <video controls className="w-full border border-zinc-700" style={{ maxHeight: '480px' }}>
+                          <source src={speaker.video} type="video/mp4" />
+                        </video>
+
+                        {speaker.bio && speaker.highlights && (
+                          <div className="space-y-3 text-sm text-gray-400">
+                            {speaker.bio.map((line, i) => <p key={i}>{line}</p>)}
+                            <ul className="space-y-2 mt-2">
+                              {speaker.highlights.map((h, i) => (
+                                <li key={i} className="flex gap-2">
+                                  <span className="text-white font-semibold shrink-0">{h.label}:</span>
+                                  <span>{h.text}</span>
+                                </li>
+                              ))}
+                            </ul>
+                            {speaker.recognition && <p className="italic text-gray-500 mt-3">{speaker.recognition}</p>}
+                          </div>
+                        )}
+
+                        {speaker.speech && (
+                          <div className="space-y-3 text-sm text-gray-400 leading-relaxed">
+                            {speaker.speech.map((para, i) => <p key={i}>{para}</p>)}
+                          </div>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="border border-zinc-800 border-dashed p-8 text-center">
+                    <p className="text-gray-600 text-sm">Content coming soon.</p>
+                  </div>
+                )}
               </div>
-            )}
+            ))}
           </div>
-        ))}
+        )}
 
-        {/* Press release: hero + photos + text */}
+        {/* Press release */}
         {project.paragraphs && (
           <>
             <div className="relative w-full h-64 md:h-96 overflow-hidden">
