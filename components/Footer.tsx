@@ -3,14 +3,14 @@ import Image from 'next/image'
 
 export default function Footer() {
   return (
-    <footer className="bg-black border-t border-zinc-800 mt-auto">
+    <footer className="bg-[#12002e] border-t border-zinc-800 mt-auto">
       <div className="max-w-7xl mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           <div>
             <div className="flex items-center gap-3 mb-4">
               <Image src="/logo.png" alt="ICET Logo" width={60} height={60} className="rounded-full" />
               <div>
-                <p className="text-lavender-300 text-xs">அனைத்துலக ஈழத்தமிழர் மக்களவை</p>
+                <p className="text-[#D1C4E9] text-xs">அனைத்துலக ஈழத்தமிழர் மக்களவை</p>
                 <p className="text-white text-sm font-bold">International Council of Eelam Tamils</p>
               </div>
             </div>

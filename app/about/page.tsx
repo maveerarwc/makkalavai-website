@@ -12,8 +12,8 @@ export default function AboutPage() {
   ]
 
   return (
-    <div className="bg-black min-h-screen">
-      <div className="bg-zinc-900 border-b border-zinc-800 py-10 md:py-16 px-4">
+    <div className="bg-[#12002e] min-h-screen">
+      <div className="bg-[#1e0050] border-b border-[#3d0082] py-10 md:py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-4">
             <div className="w-1 h-8 bg-red-700" />
@@ -48,7 +48,7 @@ export default function AboutPage() {
           </p>
           <div className="space-y-4">
             {aims.map((aim, i) => (
-              <div key={i} className="flex items-start gap-4 border-l-2 border-zinc-700 hover:border-red-700 transition pl-6 py-2">
+              <div key={i} className="flex items-start gap-4 border-l-2 border-[#3d0082] hover:border-red-700 transition pl-6 py-2">
                 <span className="text-red-600 font-bold text-sm mt-0.5 shrink-0">{String(i + 1).padStart(2, '0')}</span>
                 <p className="text-gray-400 leading-relaxed text-sm">{aim}</p>
               </div>
@@ -56,8 +56,8 @@ export default function AboutPage() {
           </div>
         </div>
 
-        <div className="bg-zinc-900 border border-zinc-800 p-6">
-          <p className="text-lavender-300 font-semibold mb-2">Registration</p>
+        <div className="bg-[#1e0050] border border-[#3d0082] p-6">
+          <p className="text-[#D1C4E9] font-semibold mb-2">Registration</p>
           <p className="text-gray-400 text-sm">Registration Number: 1018.804.460</p>
           <p className="text-gray-400 text-sm mt-1">Email: icetoffice1@gmail.com</p>
         </div>

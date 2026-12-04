@@ -12,13 +12,13 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
   if (!project) notFound()
 
   return (
-    <div className="bg-royal-950 min-h-screen">
+    <div className="bg-[#12002e] min-h-screen">
       {/* Header */}
-      <div className="bg-royal-900 border-b border-royal-800 py-10 px-4">
+      <div className="bg-[#1e0050] border-b border-[#2d0070] py-10 px-4">
         <div className="max-w-6xl mx-auto">
-          <Link href="/projects" className="text-gray-500 hover:text-accent-300 text-sm mb-4 inline-block transition">← Back to Projects</Link>
+          <Link href="/projects" className="text-gray-500 hover:text-[#D1C4E9] text-sm mb-4 inline-block transition">← Back to Projects</Link>
           <div className="flex items-center gap-4 mb-2">
-            <div className="w-1 h-8 bg-accent-600" />
+            <div className="w-1 h-8 bg-[#3F51B5]" />
             <h1 className="text-3xl font-bold text-white uppercase tracking-wider">{project.title}</h1>
           </div>
           <p className="text-gray-400 pl-5">{project.location} — {project.date}</p>
@@ -34,7 +34,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
             <div className="flex flex-wrap gap-2">
               {project.countries.map(country => (
                 <a key={country.code} href={`#${country.code}`}
-                  className={`px-4 py-2 text-sm font-semibold border transition ${country.speakers?.length ? 'border-accent-500 text-white hover:bg-accent-600' : 'border-royal-700 text-gray-500 cursor-default'}`}>
+                  className={`px-4 py-2 text-sm font-semibold border transition ${country.speakers?.length ? 'border-[#6A5ACD] text-white hover:bg-[#3F51B5]' : 'border-[#3d0082] text-gray-500 cursor-default'}`}>
                   {country.flag} {country.name}
                 </a>
               ))}
@@ -42,25 +42,25 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
 
             {project.countries.map(country => (
               <div key={country.code} id={country.code}>
-                <h2 className="text-2xl font-bold text-white border-l-4 border-accent-500 pl-4 mb-6">
+                <h2 className="text-2xl font-bold text-white border-l-4 border-[#6A5ACD] pl-4 mb-6">
                   {country.flag} {country.name}
                 </h2>
 
                 {country.speakers && country.speakers.length > 0 ? (
                   <div className="space-y-10">
                     {country.speakers.map(speaker => (
-                      <div key={speaker.id} className="border border-royal-800 p-6 md:p-8 space-y-6">
+                      <div key={speaker.id} className="border border-[#2d0070] p-6 md:p-8 space-y-6">
                         <div className="flex items-center gap-4">
                           {speaker.photo && (
-                            <img src={speaker.photo} alt={speaker.name} className="w-16 h-16 rounded-full object-cover shrink-0 border-2 border-royal-700" />
+                            <img src={speaker.photo} alt={speaker.name} className="w-16 h-16 rounded-full object-cover shrink-0 border-2 border-[#3d0082]" />
                           )}
                           <div>
                             <p className="text-white font-bold text-lg">{speaker.name}</p>
-                            <p className="text-accent-300 text-sm">{speaker.role}</p>
+                            <p className="text-[#D1C4E9] text-sm">{speaker.role}</p>
                           </div>
                         </div>
 
-                        <video controls className="w-full border border-royal-700" style={{ maxHeight: '480px' }}>
+                        <video controls className="w-full border border-[#3d0082]" style={{ maxHeight: '480px' }}>
                           <source src={speaker.video} type="video/mp4" />
                         </video>
 
@@ -88,7 +88,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                     ))}
                   </div>
                 ) : (
-                  <div className="border border-royal-800 border-dashed p-8 text-center">
+                  <div className="border border-[#2d0070] border-dashed p-8 text-center">
                     <p className="text-gray-600 text-sm">Content coming soon.</p>
                   </div>
                 )}

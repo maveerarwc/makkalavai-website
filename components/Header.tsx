@@ -18,13 +18,13 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   return (
-    <header className="bg-black border-b border-red-800">
+    <header className="bg-[#12002e] border-b border-red-800">
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between py-3">
           <Link href="/" className="flex items-center gap-2">
             <Image src="/logo.png" alt="ICET Logo" width={54} height={54} className="rounded-full shrink-0" />
             <div className="min-w-0">
-              <p className="text-lavender-300 text-xs font-semibold leading-tight truncate">அனைத்துலக ஈழத்தமிழர் மக்களவை</p>
+              <p className="text-[#D1C4E9] text-xs font-semibold leading-tight truncate">அனைத்துலக ஈழத்தமிழர் மக்களவை</p>
               <p className="text-white text-sm font-bold leading-tight">International Council Of Eelam Tamils</p>
             </div>
           </Link>
@@ -38,7 +38,7 @@ export default function Header() {
           </button>
         </div>
       </div>
-      <nav className="bg-zinc-900 border-t border-zinc-800">
+      <nav className="bg-[#1e0050] border-t border-[#3d0082]">
         <div className="max-w-7xl mx-auto px-4">
           <ul className="hidden md:flex items-center gap-1">
             {navLinks.map(link => (

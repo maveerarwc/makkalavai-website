@@ -22,14 +22,14 @@ export default function AntonBalasinghamPage() {
   ]
 
   return (
-    <div className="bg-black min-h-screen">
-      <div className="bg-zinc-900 border-b border-zinc-800 py-10 md:py-16 px-4">
+    <div className="bg-[#12002e] min-h-screen">
+      <div className="bg-[#1e0050] border-b border-[#3d0082] py-10 md:py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-4">
             <div className="w-1 h-8 bg-red-700" />
             <h1 className="text-3xl font-bold text-white uppercase tracking-wider">Anton Balasingham</h1>
           </div>
-          <p className="text-lavender-300 text-lg font-semibold">The Voice of the Nation</p>
+          <p className="text-[#D1C4E9] text-lg font-semibold">The Voice of the Nation</p>
           <p className="text-gray-400 mt-2 text-sm max-w-3xl">
             This is the official archive of the works and interviews of Anton Balasingham. His works have been published by kind permission of his wife Dr Adele Balasingham, the sole heir and copyright holder of his works.
           </p>
@@ -52,7 +52,7 @@ export default function AntonBalasinghamPage() {
         <div>
           <h2 className="text-2xl font-bold text-white mb-6 border-l-4 border-red-700 pl-4">Who Was Anton Balasingham?</h2>
           <p className="text-gray-300 leading-relaxed text-lg mb-4">
-            Anton Balasingham was the chief political strategist, chief negotiator and political adviser of the Liberation Tigers of Tamil Eelam. Affectionately known among the Tamil people as <span className="text-lavender-300 font-semibold">"Bala Annai"</span> (elder brother), he dedicated his entire life to the cause of Tamil liberation and the pursuit of a just and peaceful resolution to the Tamil national question.
+            Anton Balasingham was the chief political strategist, chief negotiator and political adviser of the Liberation Tigers of Tamil Eelam. Affectionately known among the Tamil people as <span className="text-[#D1C4E9] font-semibold">"Bala Annai"</span> (elder brother), he dedicated his entire life to the cause of Tamil liberation and the pursuit of a just and peaceful resolution to the Tamil national question.
           </p>
           <p className="text-gray-400 leading-relaxed">
             He was a prolific writer, a powerful orator and a deeply principled thinker whose works spanned decades of political struggle. His speeches, interviews, booklets and books remain essential documents for understanding the Tamil struggle for self-determination.
@@ -65,8 +65,8 @@ export default function AntonBalasinghamPage() {
           <p className="text-gray-400 leading-relaxed mb-6">
             Balasingham's writings and speeches reveal a man driven not by hatred, but by an unwavering commitment to justice for his people. In his historic speech at the inaugural session of the peace talks in Thailand in September 2002, he expressed the core aspiration of the Tamil people in words that still resonate today:
           </p>
-          <blockquote className="border-l-4 border-yellow-500 bg-zinc-900 p-6 my-6">
-            <p className="text-lavender-300 text-xl italic leading-relaxed">
+          <blockquote className="border-l-4 border-yellow-500 bg-[#1e0050] p-6 my-6">
+            <p className="text-[#D1C4E9] text-xl italic leading-relaxed">
               "The deepest aspiration of our people is peace, a peace with justice and freedom; a permanent peace in which our people enjoy their right to self-determination and co-exist with others."
             </p>
           </blockquote>
@@ -95,7 +95,7 @@ export default function AntonBalasinghamPage() {
           <p className="text-gray-400 leading-relaxed mb-6">
             In his last public statement, published on 22 November 2006 — just weeks before his passing — Balasingham spoke with characteristic humility and selflessness:
           </p>
-          <blockquote className="border-l-4 border-red-700 bg-zinc-900 p-6 my-6">
+          <blockquote className="border-l-4 border-red-700 bg-[#1e0050] p-6 my-6">
             <p className="text-gray-300 text-lg italic leading-relaxed">
               "It is an unfortunate personal tragedy. However, when compared to the vast ocean of the collective tragedy faced by my people, my illness is merely a pebble. I am deeply sad that I am crippled by this illness, unable to contribute anything substantial towards the alleviation of the immense suffering and oppression of my people."
             </p>
@@ -111,9 +111,9 @@ export default function AntonBalasinghamPage() {
           <p className="text-gray-400 leading-relaxed mb-6">
             Anton Balasingham passed away on 14 December 2006. His works continue to inspire and guide the Tamil liberation movement and all those who believe in justice, self-determination and the rights of oppressed peoples.
           </p>
-          <div className="bg-zinc-900 border border-zinc-800 p-6">
+          <div className="bg-[#1e0050] border border-[#3d0082] p-6">
             <p className="text-gray-400 text-sm mb-2">His complete collection is preserved and accessible at:</p>
-            <p className="text-lavender-300 font-semibold">antonbalasingham.com</p>
+            <p className="text-[#D1C4E9] font-semibold">antonbalasingham.com</p>
             <p className="text-gray-600 text-xs mt-3">Published by kind permission of Dr Adele Balasingham, sole heir and copyright holder of his works.</p>
           </div>
         </div>
@@ -138,7 +138,7 @@ export default function AntonBalasinghamPage() {
           <h2 className="text-2xl font-bold text-white mb-6 border-l-4 border-red-700 pl-4">Audio — About Balasingham</h2>
           <div className="space-y-4">
             {audioFiles.map(({ file, label }) => (
-              <div key={file} className="bg-zinc-900 border border-zinc-800 p-4">
+              <div key={file} className="bg-[#1e0050] border border-[#3d0082] p-4">
                 <p className="text-white text-sm font-semibold mb-2">{label}</p>
                 <audio controls className="w-full">
                   <source src={`/Anton Balasingam/04_Audio about Balasingam/${file}`} type="audio/mpeg" />

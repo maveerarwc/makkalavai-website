@@ -35,14 +35,14 @@ export default function PeaceTalksPage() {
   ]
 
   return (
-    <div className="bg-black min-h-screen">
-      <div className="bg-zinc-900 border-b border-zinc-800 py-10 md:py-16 px-4">
+    <div className="bg-[#12002e] min-h-screen">
+      <div className="bg-[#1e0050] border-b border-[#3d0082] py-10 md:py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-4">
             <div className="w-1 h-8 bg-red-700" />
             <h1 className="text-3xl font-bold text-white uppercase tracking-wider">Peace Talks</h1>
           </div>
-          <p className="text-lavender-300 text-lg font-semibold mb-4">Peace Talks: Tamileelam – Sri Lanka</p>
+          <p className="text-[#D1C4E9] text-lg font-semibold mb-4">Peace Talks: Tamileelam – Sri Lanka</p>
           <p className="text-gray-400 max-w-3xl leading-relaxed">
             Throughout decades of conflict, multiple rounds of peace negotiations took place between the Tamil Eelam leadership and the Sri Lankan government. Each attempt represented a genuine effort to find a peaceful political solution to the Tamil question — yet every round of talks ultimately collapsed, primarily due to the Sri Lankan government's failure to honour agreements and its continued military aggression against the Tamil people.
           </p>
@@ -53,10 +53,10 @@ export default function PeaceTalksPage() {
       </div>
 
       {/* Tab navigation */}
-      <div className="border-b border-zinc-800">
+      <div className="border-b border-[#3d0082]">
         <div className="max-w-6xl mx-auto px-4 flex overflow-x-auto">
           {talks.map(talk => (
-            <a key={talk.id} href={`#${talk.id}`} className="px-6 py-3 text-sm font-semibold text-gray-400 hover:text-white hover:bg-zinc-800 transition whitespace-nowrap border-b-2 border-transparent hover:border-red-700">
+            <a key={talk.id} href={`#${talk.id}`} className="px-6 py-3 text-sm font-semibold text-gray-400 hover:text-white hover:bg-[#2d0070] transition whitespace-nowrap border-b-2 border-transparent hover:border-red-700">
               {talk.location}
             </a>
           ))}
@@ -76,7 +76,7 @@ export default function PeaceTalksPage() {
               </div>
 
               {/* PDF viewer */}
-              <div className="bg-zinc-900 border border-zinc-800 p-4">
+              <div className="bg-[#1e0050] border border-[#3d0082] p-4">
                 <div className="flex items-center justify-between mb-3">
                   <p className="text-gray-400 text-sm">📄 Official Document — {talk.location}</p>
                   <a
@@ -90,7 +90,7 @@ export default function PeaceTalksPage() {
                 </div>
                 <iframe
                   src={talk.pdf}
-                  className="hidden md:block w-full h-96 border border-zinc-700"
+                  className="hidden md:block w-full h-96 border border-[#3d0082]"
                   title={talk.title}
                 />
                 <p className="md:hidden text-gray-500 text-xs mt-2">Open the PDF via the button above to view the document.</p>

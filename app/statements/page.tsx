@@ -23,8 +23,8 @@ export default function StatementsPage() {
   const statements = getStatements()
 
   return (
-    <div className="bg-black min-h-screen">
-      <div className="bg-zinc-900 border-b border-zinc-800 py-10 md:py-16 px-4">
+    <div className="bg-[#12002e] min-h-screen">
+      <div className="bg-[#1e0050] border-b border-[#3d0082] py-10 md:py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-4">
             <div className="w-1 h-8 bg-red-700" />
@@ -55,14 +55,14 @@ export default function StatementsPage() {
             {/* Desktop: native PDF embed */}
             <iframe
               src={statement.path}
-              className="hidden md:block w-full border border-zinc-800"
+              className="hidden md:block w-full border border-[#3d0082]"
               style={{ height: '85vh' }}
               title={statement.title}
             />
             {/* Mobile: Google Docs viewer scales PDF to screen width */}
             <iframe
               src={`https://docs.google.com/viewer?url=${encodeURIComponent(`https://makkalavai.com${statement.path}`)}&embedded=true`}
-              className="block md:hidden w-full border border-zinc-800"
+              className="block md:hidden w-full border border-[#3d0082]"
               style={{ height: '85vh' }}
               title={statement.title}
             />

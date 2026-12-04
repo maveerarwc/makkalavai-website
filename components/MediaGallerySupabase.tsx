@@ -55,7 +55,7 @@ export default function MediaGallerySupabase() {
           <div key={photo.id} className="relative aspect-video overflow-hidden cursor-pointer group" onClick={() => setSelected(photo.image_url)}>
             <img src={photo.image_url} alt={photo.title} className="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
             {photo.title && (
-              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-end p-3">
+              <div className="absolute inset-0 bg-[#12002e]/60 opacity-0 group-hover:opacity-100 transition flex items-end p-3">
                 <p className="text-white text-sm font-medium">{photo.title}</p>
               </div>
             )}
@@ -64,7 +64,7 @@ export default function MediaGallerySupabase() {
       </div>
 
       {selected && (
-        <div className="fixed inset-0 bg-black/90 z-50 flex items-center justify-center p-4" onClick={() => setSelected(null)}>
+        <div className="fixed inset-0 bg-[#12002e]/90 z-50 flex items-center justify-center p-4" onClick={() => setSelected(null)}>
           <img src={selected} alt="" className="max-h-[90vh] max-w-[90vw] object-contain" />
           <button className="absolute top-4 right-4 text-white text-3xl" onClick={() => setSelected(null)}>×</button>
         </div>

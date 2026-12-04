@@ -1,8 +1,8 @@
 'use client'
 export default function ContactPage() {
   return (
-    <div className="bg-black min-h-screen">
-      <div className="bg-zinc-900 border-b border-zinc-800 py-10 md:py-16 px-4">
+    <div className="bg-[#12002e] min-h-screen">
+      <div className="bg-[#1e0050] border-b border-[#3d0082] py-10 md:py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-4">
             <div className="w-1 h-8 bg-red-700" />
@@ -40,15 +40,15 @@ export default function ContactPage() {
             <form className="space-y-4" onSubmit={e => e.preventDefault()}>
               <div>
                 <label className="text-gray-400 text-sm block mb-1">Name</label>
-                <input type="text" className="w-full bg-zinc-900 border border-zinc-700 text-white px-4 py-2 focus:outline-none focus:border-red-700" />
+                <input type="text" className="w-full bg-[#1e0050] border border-[#3d0082] text-white px-4 py-2 focus:outline-none focus:border-red-700" />
               </div>
               <div>
                 <label className="text-gray-400 text-sm block mb-1">Email</label>
-                <input type="email" className="w-full bg-zinc-900 border border-zinc-700 text-white px-4 py-2 focus:outline-none focus:border-red-700" />
+                <input type="email" className="w-full bg-[#1e0050] border border-[#3d0082] text-white px-4 py-2 focus:outline-none focus:border-red-700" />
               </div>
               <div>
                 <label className="text-gray-400 text-sm block mb-1">Message</label>
-                <textarea rows={5} className="w-full bg-zinc-900 border border-zinc-700 text-white px-4 py-2 focus:outline-none focus:border-red-700" />
+                <textarea rows={5} className="w-full bg-[#1e0050] border border-[#3d0082] text-white px-4 py-2 focus:outline-none focus:border-red-700" />
               </div>
               <button type="submit" className="bg-red-700 hover:bg-red-600 text-white px-6 py-2 font-semibold text-sm transition">
                 Send Message

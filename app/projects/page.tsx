@@ -3,8 +3,8 @@ import { PROJECTS } from '@/lib/projects'
 
 export default function ProjectsPage() {
   return (
-    <div className="bg-black min-h-screen">
-      <div className="bg-zinc-900 border-b border-zinc-800 py-10 px-4">
+    <div className="bg-[#12002e] min-h-screen">
+      <div className="bg-[#1e0050] border-b border-[#3d0082] py-10 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-2">
             <div className="w-1 h-8 bg-red-700" />
@@ -17,7 +17,7 @@ export default function ProjectsPage() {
       <div className="max-w-6xl mx-auto px-4 py-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {PROJECTS.map(project => (
-            <Link key={project.slug} href={`/projects/${project.slug}`} className="group border border-zinc-800 hover:border-red-700 transition block">
+            <Link key={project.slug} href={`/projects/${project.slug}`} className="group border border-[#3d0082] hover:border-red-700 transition block">
               <div className="relative h-56 overflow-hidden">
                 <img
                   src={project.coverImage}
