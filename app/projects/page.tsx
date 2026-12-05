@@ -26,7 +26,7 @@ export default function ProjectsPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-4">
-                  <span className="text-xs font-bold uppercase tracking-widest text-[#4B0082] border border-[#4B0082] px-2 py-1">{project.category}</span>
+                  <span className="text-xs font-bold uppercase tracking-widest text-white bg-[#4B0082] px-2 py-1">{project.category}</span>
                 </div>
               </div>
               <div className="p-5">
