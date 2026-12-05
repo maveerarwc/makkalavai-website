@@ -96,21 +96,29 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-4">
             {[
-              { flag: '🇬🇧', name: 'United Kingdom' },
-              { flag: '🇳🇱', name: 'Netherlands' },
-              { flag: '🇧🇪', name: 'Belgium' },
-              { flag: '🇩🇪', name: 'Germany' },
-              { flag: '🇫🇷', name: 'France' },
-              { flag: '🇨🇭', name: 'Switzerland' },
-              { flag: '🇮🇹', name: 'Italy' },
-              { flag: '🇩🇰', name: 'Denmark' },
-              { flag: '🇳🇴', name: 'Norway' },
-              { flag: '🇫🇮', name: 'Finland' },
-              { flag: '🇨🇦', name: 'Canada' },
-              { flag: '🇦🇺', name: 'Australia' },
-            ].map(({ flag, name }) => (
-              <div key={name} className="flex flex-col items-center gap-2 p-4 border border-gray-100 hover:border-[#4B0082] hover:shadow-sm transition group">
-                <span className="text-4xl">{flag}</span>
+              { code: 'gb', name: 'United Kingdom' },
+              { code: 'nl', name: 'Netherlands' },
+              { code: 'be', name: 'Belgium' },
+              { code: 'de', name: 'Germany' },
+              { code: 'fr', name: 'France' },
+              { code: 'ch', name: 'Switzerland' },
+              { code: 'it', name: 'Italy' },
+              { code: 'dk', name: 'Denmark' },
+              { code: 'no', name: 'Norway' },
+              { code: 'fi', name: 'Finland' },
+              { code: 'ca', name: 'Canada' },
+              { code: 'au', name: 'Australia' },
+            ].map(({ code, name }) => (
+              <div key={name} className="flex flex-col items-center gap-3 p-4 border border-gray-100 hover:border-[#4B0082] hover:shadow-sm transition group">
+                <img
+                  src={`https://flagcdn.com/w80/${code}.png`}
+                  srcSet={`https://flagcdn.com/w160/${code}.png 2x`}
+                  width={80}
+                  height={53}
+                  alt={name}
+                  className="w-full max-w-[72px] object-cover border border-gray-200"
+                  style={{ aspectRatio: '3/2' }}
+                />
                 <span className="text-xs text-gray-600 font-medium text-center leading-tight group-hover:text-[#4B0082] transition">{name}</span>
               </div>
             ))}
