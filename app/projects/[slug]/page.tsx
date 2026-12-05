@@ -97,30 +97,53 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
           </div>
         )}
 
-        {/* Press release */}
+        {/* Press release / article */}
         {project.paragraphs && (
-          <>
-            <div className="relative w-full h-64 md:h-96 overflow-hidden">
-              <img src={project.coverImage} alt={project.title} className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
-            </div>
-
-            {project.images && (
-              <div className="grid grid-cols-3 gap-1">
-                {project.images.map((img, i) => (
-                  <div key={i} className="h-28 overflow-hidden">
-                    <img src={img} alt="" className="w-full h-full object-cover" />
+          <div className="max-w-3xl mx-auto space-y-8">
+            {project.paragraphs.map((para, i) => (
+              <div key={i}>
+                <p className="text-gray-700 leading-relaxed text-base">{para}</p>
+                {project.images && project.images[i] && (
+                  <div className="mt-6 overflow-hidden border border-gray-100">
+                    <img
+                      src={project.images[i]}
+                      alt=""
+                      className="w-full object-cover max-h-[480px]"
+                    />
                   </div>
-                ))}
+                )}
+              </div>
+            ))}
+
+            {/* UN PDF download + embed */}
+            {project.pdfUrl && (
+              <div className="mt-12 border-t border-gray-200 pt-10">
+                <div className="flex items-center justify-between mb-4">
+                  <h2 className="text-xl font-bold text-gray-900">UN Full Report</h2>
+                  <a
+                    href={project.pdfUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="border border-[#4B0082] text-[#4B0082] hover:bg-[#4B0082] hover:text-white text-xs font-semibold px-4 py-2 transition"
+                  >
+                    Download PDF
+                  </a>
+                </div>
+                <iframe
+                  src={project.pdfUrl}
+                  className="hidden md:block w-full border border-gray-200"
+                  style={{ height: '85vh' }}
+                  title="UN Report"
+                />
+                <iframe
+                  src={`https://docs.google.com/viewer?url=${encodeURIComponent(`https://makkalavai.com${project.pdfUrl}`)}&embedded=true`}
+                  className="block md:hidden w-full border border-gray-200"
+                  style={{ height: '85vh' }}
+                  title="UN Report"
+                />
               </div>
             )}
-
-            <div className="space-y-4">
-              {project.paragraphs.map((p, i) => (
-                <p key={i} className="text-gray-500 leading-relaxed">{p}</p>
-              ))}
-            </div>
-          </>
+          </div>
         )}
 
       </div>

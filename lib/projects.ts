@@ -30,6 +30,7 @@ export type Project = {
   // Press release type
   images?: string[]
   paragraphs?: string[]
+  pdfUrl?: string
 }
 
 export const PROJECTS: Project[] = [
@@ -109,6 +110,42 @@ export const PROJECTS: Project[] = [
       { code: 'fi', name: 'Finland', flag: '🇫🇮' },
       { code: 'no', name: 'Norway', flag: '🇳🇴' },
     ],
+  },
+  {
+    slug: 'un-report-2026',
+    title: '"I Died Many Times" — UN Affirms Tamil Genocide',
+    category: 'Analysis',
+    date: 'December 2026',
+    location: 'International',
+    coverImage: '/Projects/UN-Report-2026/photo3-food-queue.webp',
+    summary: 'The latest OHCHR report recognises the systematic collapse of humanitarian protection during the final stages of the conflict, identifying September 2008 as a critical turning point in the Tamil Genocide.',
+    paragraphs: [
+      'The latest report by the Office of the United Nations High Commissioner for Human Rights (OHCHR), titled "I Died Many Times: Attacks on Humanitarian Assistance in Sri Lanka, 20 Years On", provides important recognition of the systematic collapse of humanitarian protection during the final years of the armed conflict.',
+      'This report draws particular attention to an earlier and crucial turning point: September 2008, when international humanitarian organisations and United Nations agencies were ordered to withdraw their personnel from the Vanni.',
+      'The report identifies this withdrawal as a decisive moment that deprived hundreds of thousands of Tamil civilians not only of essential humanitarian assistance but also of an international presence capable of witnessing, monitoring and documenting violations. It further acknowledges that the withdrawal severely weakened humanitarian operations, reduced aid convoys and removed the protective presence of international organisations at a time when civilians were increasingly exposed to grave danger.',
+      'The testimonies documented by OHCHR are particularly powerful. Humanitarian workers described the progressive restriction and manipulation of humanitarian assistance, creating increasingly unbearable conditions for civilians trapped in the conflict zone. Medical personnel recalled treating overwhelming numbers of wounded and critically ill patients without essential medicines, anaesthetics, antibiotics, blood supplies and surgical equipment. Many were left unable to provide even basic life-saving treatment.',
+      'There was no access to adequate medical care. Civilians were treated, if they were fortunate enough, with the very limited medicines available, as the Sri Lankan Government\'s embargo on food and medical supplies left essential resources desperately scarce.',
+      'The food embargo left civilians trapped in the No Fire Zone facing severe food shortages and widespread malnutrition.',
+      'Due to repeated and deliberate attacks on hospitals by the Sri Lankan Government\'s forces, despite healthcare facilities having shared their coordinates and locations, hospitals were reduced to makeshift tents. With medical infrastructure destroyed and resources exhausted, patients were forced to receive treatment on beds, wherever space remained, and even on the bare floors.',
+      'Even emergency medical vehicles, intended to transport and save lives, were not spared from the continuous attacks.',
+      'Importantly, OHCHR also acknowledges that, twenty years later, none of the emblematic incidents examined in the report has resulted in an individual being held criminally responsible. It calls upon the Sri Lankan Government to acknowledge the attacks against humanitarian and medical personnel, issue a public apology, conduct independent investigations, prosecute those responsible, provide reparations to victims and families, and address responsibility at command level.',
+      'For the Tamil people, this recognition matters. It reinforces what survivors, witnesses and generations of advocates have been saying for years. The international community\'s withdrawal in September 2008 was a critical moment in the unfolding Tamil Genocide.',
+      'This report is not the final recognition, nor does it deliver the justice that victims and survivors deserve. It also does not constitute a formal United Nations determination that genocide occurred. Nevertheless, its documentation represents an important contribution to the historical record and strengthens the continuing demand for truth, accountability and justice.',
+      'After years of advocacy, the voices of those who witnessed these atrocities continue to find their way into international records. Their testimonies must not be forgotten, their suffering must not be denied, and their pursuit of justice must not be abandoned.',
+      'The struggle for truth and accountability continues. Justice delayed must never become justice denied.',
+    ],
+    images: [
+      '/Projects/UN-Report-2026/photo1-wounded-child.webp',
+      '/Projects/UN-Report-2026/photo3-food-queue.webp',
+      '/Projects/UN-Report-2026/photo4-malnourished.webp',
+      '/Projects/UN-Report-2026/photo2-wounded-ground.webp',
+      '/Projects/UN-Report-2026/photo5-makeshift-hospital.webp',
+      '/Projects/UN-Report-2026/photo8-field-hospital.webp',
+      '/Projects/UN-Report-2026/photo6-destroyed-hospital.jpg',
+      '/Projects/UN-Report-2026/photo7-destroyed-grounds.jpg',
+      '/Projects/UN-Report-2026/photo9-ambulance.webp',
+    ],
+    pdfUrl: '/Projects/UN-Report-2026/un-report.pdf',
   },
   {
     slug: 'ezhu-tamila-2026',
