@@ -11,6 +11,7 @@ const navLinks = [
   { href: '/peace-talks', label: 'Peace Talks' },
   { href: '/anton-balasingham', label: 'Anton Balasingham' },
   { href: '/about', label: 'About' },
+  { href: '/network', label: 'Network' },
   { href: '/contact', label: 'Contact' },
 ]
 
