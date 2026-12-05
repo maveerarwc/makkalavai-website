@@ -125,52 +125,59 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
           </div>
         )}
 
-        {/* Press release / article */}
-        {project.paragraphs && (
-          <div className="max-w-3xl mx-auto space-y-8">
-            {project.paragraphs.map((para, i) => (
-              <div key={i}>
-                <p className="text-gray-700 leading-relaxed text-base">{para}</p>
-                {project.images && project.images[i] && (
-                  <div className="mt-6 overflow-hidden border border-gray-100">
-                    <img
-                      src={project.images[i]}
-                      alt=""
-                      className="w-full object-cover max-h-[480px]"
-                    />
-                  </div>
-                )}
-              </div>
-            ))}
+        {/* Rich article content (text / image+caption / quote) */}
+        {project.content && (
+          <div className="max-w-2xl mx-auto space-y-6">
+            {project.content.map((block, i) => {
+              if (block.type === 'text' && block.image) {
+                return (
+                  <figure key={i} className="my-8">
+                    <img src={block.image} alt="" className="w-full object-cover max-h-[500px]" />
+                  </figure>
+                )
+              }
+              if (block.type === 'caption') {
+                return (
+                  <figcaption key={i} className="border-l-4 border-gray-300 pl-4 text-sm text-gray-500 italic leading-relaxed -mt-2 mb-6">
+                    {block.text}
+                  </figcaption>
+                )
+              }
+              if (block.type === 'quote') {
+                return (
+                  <blockquote key={i} className="border-l-4 border-[#4B0082] pl-5 my-8">
+                    <p className="text-lg font-semibold text-gray-800 italic leading-relaxed">{block.text}</p>
+                  </blockquote>
+                )
+              }
+              return (
+                <p key={i} className="text-gray-800 leading-8 text-[17px]">{block.text}</p>
+              )
+            })}
 
-            {/* UN PDF download + embed */}
+            {/* PDF */}
             {project.pdfUrl && (
               <div className="mt-12 border-t border-gray-200 pt-10">
                 <div className="flex items-center justify-between mb-4">
                   <h2 className="text-xl font-bold text-gray-900">UN Full Report</h2>
-                  <a
-                    href={project.pdfUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="border border-[#4B0082] text-[#4B0082] hover:bg-[#4B0082] hover:text-white text-xs font-semibold px-4 py-2 transition"
-                  >
+                  <a href={project.pdfUrl} target="_blank" rel="noopener noreferrer"
+                    className="border border-[#4B0082] text-[#4B0082] hover:bg-[#4B0082] hover:text-white text-xs font-semibold px-4 py-2 transition">
                     Download PDF
                   </a>
                 </div>
-                <iframe
-                  src={project.pdfUrl}
-                  className="hidden md:block w-full border border-gray-200"
-                  style={{ height: '85vh' }}
-                  title="UN Report"
-                />
-                <iframe
-                  src={`https://docs.google.com/viewer?url=${encodeURIComponent(`https://makkalavai.com${project.pdfUrl}`)}&embedded=true`}
-                  className="block md:hidden w-full border border-gray-200"
-                  style={{ height: '85vh' }}
-                  title="UN Report"
-                />
+                <iframe src={project.pdfUrl} className="hidden md:block w-full border border-gray-200" style={{ height: '85vh' }} title="UN Report" />
+                <iframe src={`https://docs.google.com/viewer?url=${encodeURIComponent(`https://makkalavai.com${project.pdfUrl}`)}&embedded=true`} className="block md:hidden w-full border border-gray-200" style={{ height: '85vh' }} title="UN Report" />
               </div>
             )}
+          </div>
+        )}
+
+        {/* Legacy press release (paragraphs only) */}
+        {project.paragraphs && !project.content && (
+          <div className="max-w-2xl mx-auto space-y-6">
+            {project.paragraphs.map((para, i) => (
+              <p key={i} className="text-gray-800 leading-8 text-[17px]">{para}</p>
+            ))}
           </div>
         )}
 
