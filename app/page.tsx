@@ -87,6 +87,37 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Our Chapters */}
+      <section className="bg-white py-20 px-4 border-t border-gray-100">
+        <div className="max-w-6xl mx-auto">
+          <div className="flex items-center gap-4 mb-10">
+            <div className="w-1 h-8 bg-[#4B0082]" />
+            <h2 className="text-2xl font-bold text-gray-900 uppercase tracking-wider">Our Chapters</h2>
+          </div>
+          <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-4">
+            {[
+              { flag: '🇬🇧', name: 'United Kingdom' },
+              { flag: '🇳🇱', name: 'Netherlands' },
+              { flag: '🇧🇪', name: 'Belgium' },
+              { flag: '🇩🇪', name: 'Germany' },
+              { flag: '🇫🇷', name: 'France' },
+              { flag: '🇨🇭', name: 'Switzerland' },
+              { flag: '🇮🇹', name: 'Italy' },
+              { flag: '🇩🇰', name: 'Denmark' },
+              { flag: '🇳🇴', name: 'Norway' },
+              { flag: '🇫🇮', name: 'Finland' },
+              { flag: '🇨🇦', name: 'Canada' },
+              { flag: '🇦🇺', name: 'Australia' },
+            ].map(({ flag, name }) => (
+              <div key={name} className="flex flex-col items-center gap-2 p-4 border border-gray-100 hover:border-[#4B0082] hover:shadow-sm transition group">
+                <span className="text-4xl">{flag}</span>
+                <span className="text-xs text-gray-600 font-medium text-center leading-tight group-hover:text-[#4B0082] transition">{name}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Latest News */}
       <section className="bg-white py-20 px-4">
         <div className="max-w-6xl mx-auto">
