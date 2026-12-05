@@ -1,9 +1,37 @@
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { PROJECTS } from '@/lib/projects'
+import type { Metadata } from 'next'
 
 export function generateStaticParams() {
   return PROJECTS.map(p => ({ slug: p.slug }))
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params
+  const project = PROJECTS.find(p => p.slug === slug)
+  if (!project) return {}
+
+  const imageUrl = `https://makkalavai.com${project.coverImage}`
+
+  return {
+    title: `${project.title} — ICET`,
+    description: project.summary,
+    openGraph: {
+      title: project.title,
+      description: project.summary,
+      url: `https://makkalavai.com/projects/${project.slug}`,
+      siteName: 'International Council of Eelam Tamils',
+      images: [{ url: imageUrl, width: 1200, height: 630, alt: project.title }],
+      type: 'article',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: project.title,
+      description: project.summary,
+      images: [imageUrl],
+    },
+  }
 }
 
 export default async function ProjectDetailPage({ params }: { params: Promise<{ slug: string }> }) {
