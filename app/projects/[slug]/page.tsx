@@ -127,31 +127,31 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
 
         {/* Rich article content (text / image+caption / quote) */}
         {project.content && (
-          <div className="max-w-2xl mx-auto space-y-6">
+          <div className="max-w-3xl mx-auto space-y-6">
             {project.content.map((block, i) => {
               if (block.type === 'text' && block.image) {
                 return (
-                  <figure key={i} className="my-8">
-                    <img src={block.image} alt="" className="w-full object-cover max-h-[500px]" />
+                  <figure key={i} className="my-10 -mx-4 md:-mx-16">
+                    <img src={block.image} alt="" className="w-full object-cover max-h-[560px]" />
                   </figure>
                 )
               }
               if (block.type === 'caption') {
                 return (
-                  <figcaption key={i} className="border-l-4 border-gray-300 pl-4 text-sm text-gray-500 italic leading-relaxed -mt-2 mb-6">
+                  <figcaption key={i} className="border-l-4 border-gray-300 pl-4 text-sm text-gray-500 italic leading-relaxed -mt-4 mb-6 max-w-2xl">
                     {block.text}
                   </figcaption>
                 )
               }
               if (block.type === 'quote') {
                 return (
-                  <blockquote key={i} className="border-l-4 border-[#4B0082] pl-5 my-8">
-                    <p className="text-lg font-semibold text-gray-800 italic leading-relaxed">{block.text}</p>
+                  <blockquote key={i} className="border-l-4 border-[#4B0082] pl-5 my-10">
+                    <p className="text-xl font-semibold text-gray-800 italic leading-relaxed">{block.text}</p>
                   </blockquote>
                 )
               }
               return (
-                <p key={i} className="text-gray-800 leading-8 text-[17px]">{block.text}</p>
+                <p key={i} className="text-gray-800 leading-8 text-[17px] max-w-2xl">{block.text}</p>
               )
             })}
 
